@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-AU" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{page.title}}</title>
+<meta name="description" content="{{page.description}}">
+<meta name="robots" content="{{page.robots}}">
+<link rel="canonical" href="{{page.canonical}}">
+<meta name="theme-color" content="#150b13">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Naomi Knight">
+<meta property="og:title" content="{{page.title}}">
+<meta property="og:description" content="{{page.description}}">
+<meta property="og:url" content="{{page.canonical}}">
+<meta property="og:image" content="{{page.ogImage}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/playfair-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/playfair-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/intertight-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.css?v={{v.fonts}}">
+<link rel="stylesheet" href="assets/css/main.css?v={{v.css}}">
+<script>
+  /* Runs before first paint: JS flag, first-visit intro, arrival from a full-page transition */
+  (function (d) {
+    var h = d.documentElement; h.className = h.className.replace("no-js", "js");
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var seen = null; try { seen = sessionStorage.getItem("nk:intro"); } catch (e) {}
+    if (reduce) h.classList.add("reduced");
+    if (seen || reduce) h.classList.add("no-preloader");
+    try { if (sessionStorage.getItem("nk:pt")) { h.classList.add("pt-enter"); sessionStorage.removeItem("nk:pt"); } } catch (e) {}
+    if (/[?&]notes=1/.test(location.search)) { try { sessionStorage.setItem("nk:notes", "1"); } catch (e) {} }
+    if (/[?&]notes=0/.test(location.search)) { try { sessionStorage.removeItem("nk:notes"); } catch (e) {} }
+    try { if (sessionStorage.getItem("nk:notes")) h.classList.add("notes-on"); } catch (e) {}
+  })(document);
+</script>
+{{page.schemaJson}}
+</head>
+<body data-page="{{page.slug}}" class="{{page.bodyClass}}" style="--acc: var(--k-{{page.accent}})">
+<a class="skip-link" href="#main">Skip to content</a>
+{{> preloader}}
+{{> curtain}}
+{{> header}}
+{{> menu}}
+<main id="main" data-page="{{page.slug}}" data-accent="{{page.accent}}" style="--acc: var(--k-{{page.accent}})">
+{{content}}
+</main>
+{{> footer}}
+{{> mobilebar}}
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__label"></span></div>
+<div class="notes-toggle" hidden><button type="button" data-notes-off>Notes on · hide</button></div>
+<script src="assets/js/config.js?v={{v.config}}"></script>
+<script src="assets/js/pages.js"></script>
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/tools.js?v={{v.tools}}" defer></script>
+<script src="assets/js/site.js?v={{v.site}}" defer></script>
+<script src="assets/js/motion.js?v={{v.motion}}" defer></script>
+</body>
+</html>

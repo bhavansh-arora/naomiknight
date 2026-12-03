@@ -1,0 +1,24 @@
+{
+  "name": "Naomi Knight",
+  "url": "https://naomiknight.codebunny.net",
+  "email": "naomi@naomiknight.co",
+  "location": "Goulburn, NSW 2580",
+  "abn": "37 318 028 039",
+  "linkedin": "https://www.linkedin.com/in/naomijknight/",
+  "instagram": "https://www.instagram.com/leadershiphurts/",
+  "whitepaper": "http://eepurl.com/gtT_bv",
+  "nav": [
+    { "key": "programs", "href": "programs.html", "label": "Programs", "patch": "pink" },
+    { "key": "mentoring", "href": "mentoring.html", "label": "Mentoring", "patch": "cyan" },
+    { "key": "adviser", "href": "trusted-adviser.html", "label": "Trusted Adviser", "patch": "yellow" },
+    { "key": "speaking", "href": "speaking.html", "label": "Speaking", "patch": "orange" },
+    { "key": "about", "href": "about.html", "label": "About", "patch": "purple" },
+    { "key": "manifesto", "href": "manifesto.html", "label": "Manifesto", "patch": "green" }
+  ],
+  "menuExtra": [
+    { "key": "check", "href": "ouch-check.html", "label": "The Ouch Check", "patch": "pink" },
+    { "key": "insights", "href": "insights.html", "label": "Knight's Insights", "patch": "blue" },
+    { "key": "kindness", "href": "kindness.html", "label": "Kindness Project", "patch": "yellow" },
+    { "key": "contact", "href": "contact.html", "label": "Contact", "patch": "green" }
+  ]
+}

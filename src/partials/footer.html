@@ -1,0 +1,73 @@
+<section class="cta-final t-ink {{page.ctaClass}}" data-note="Every page ends with one clear next step: an obligation-free chat, or the 60-second Ouch Check for people not ready to talk yet.">
+  <div class="cta-final__seam" aria-hidden="true">{{> seam}}</div>
+  <div class="wrap cta-final__inner">
+    <p class="label label--patch">Start a conversation</p>
+    <h2 class="h-mega cta-final__title" data-split>{{page.ctaTitle}}</h2>
+    <div class="cta-final__row">
+      <p class="lead cta-final__text" data-reveal>{{page.ctaText}}</p>
+      <div class="btn-row" data-reveal data-delay=".1">
+        <a href="contact.html" class="btn btn--pink btn--lg" data-magnetic data-cursor="Talk"><span>Start a conversation</span><svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
+        <a href="ouch-check.html" class="btn btn--ghost btn--lg" data-cursor="Begin"><span class="btn__dot" aria-hidden="true"></span>Take the Ouch Check</a>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer t-ink">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__news">
+        <p class="label label--patch">The Knight's Insights</p>
+        <h2 class="h3 footer__news-title">What are leaders facing? <em>Keep in the loop…</em></h2>
+        <p class="footer__news-text">The fort(k)nightly Insight Report: the latest thought leadership articles, speaking dates, e-books and learning links, straight to your inbox.</p>
+        <form class="news-form" data-form="newsletter" novalidate>
+          <label class="sr-only" for="nf-name-{{page.slug}}">First name</label>
+          <input id="nf-name-{{page.slug}}" name="first_name" type="text" autocomplete="given-name" placeholder="First name" required>
+          <label class="sr-only" for="nf-mail-{{page.slug}}">Email address</label>
+          <input id="nf-mail-{{page.slug}}" name="email" type="email" autocomplete="email" placeholder="Email address" required>
+          <button type="submit" class="btn btn--gold">Subscribe</button>
+          <p class="form-note">I don't spam and I only ever send you things that are worth reading.</p>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <nav class="footer__cols" aria-label="Footer">
+        <div>
+          <p class="footer__head">Work with Naomi</p>
+          <a href="programs.html">Leadership programs</a>
+          <a href="mentoring.html">Mentoring</a>
+          <a href="trusted-adviser.html">Trusted Adviser consulting</a>
+          <a href="speaking.html">Speaking</a>
+        </div>
+        <div>
+          <p class="footer__head">Explore</p>
+          <a href="about.html">About Naomi</a>
+          <a href="manifesto.html">Manifesto</a>
+          <a href="kindness.html">The Kindness Project</a>
+          <a href="insights.html">Knight's Insights</a>
+        </div>
+        <div>
+          <p class="footer__head">Tools</p>
+          <a href="ouch-check.html">The Ouch Check</a>
+          <a href="trusted-adviser.html#culture-scan">Toxicity → Trust scan</a>
+          <a href="programs.html#builder">Program builder</a>
+          <a href="contact.html">Start a conversation</a>
+        </div>
+        <div>
+          <p class="footer__head">Contact</p>
+          <a href="mailto:{{site.email}}">{{site.email}}</a>
+          <a href="{{site.linkedin}}" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="{{site.instagram}}" target="_blank" rel="noopener">Instagram · @leadershiphurts</a>
+          <p class="footer__loc">{{site.location}}<br>Working remotely or travelling to clients within Australia</p>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__mark" data-footer-mark>
+      <div class="footer__knight">{{knight}}</div>
+      <p class="footer__word" aria-label="Naomi Knight"><span class="fw">Naomi</span> <em class="fw">Knight</em></p>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span data-year>{{year}}</span> Naomi Knight · ABN {{site.abn}}</p>
+      <p>Reshaping workplaces so work doesn't permanently damage and hurt.</p>
+      <a href="#main" class="footer__top-link" data-to-top>Back to top ↑</a>
+    </div>
+  </div>
+</footer>

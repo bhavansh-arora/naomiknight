@@ -1,0 +1,5 @@
+/* Self-hosted fonts (latin subset, variable) */
+@font-face { font-family: "Playfair Display"; src: url("../fonts/playfair-normal.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url("../fonts/playfair-italic.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Inter Tight"; src: url("../fonts/intertight-normal.woff2") format("woff2"); font-weight: 300 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist Mono"; src: url("../fonts/geistmono-normal.woff2") format("woff2"); font-weight: 400 600; font-style: normal; font-display: swap; }
